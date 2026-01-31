@@ -39,7 +39,7 @@ const selectRootWindowState = ({ rootWindowState }: RootState): WindowState =>
     maximized: false,
     minimized: false,
     normal: false,
-    visible: false,
+    visible: true,
   };
 
 let _rootWindow: BrowserWindow;
