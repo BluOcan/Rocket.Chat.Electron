@@ -164,6 +164,13 @@ export const AddServerView = () => {
           padding='x24'
           method='/'
           onSubmit={handleFormSubmit}
+          style={{
+            backdropFilter: 'blur(12px)',
+            background:
+              'linear-gradient(180deg, rgba(255,255,255,0.02) 0%, rgba(0,0,0,0.4) 100%)',
+            border: '1px solid rgba(255,255,255,0.04)',
+            borderTop: '1px solid rgba(255,255,255,0.08)',
+          }}
         >
           <Margins block='x16'>
             <RocketChatLogo />

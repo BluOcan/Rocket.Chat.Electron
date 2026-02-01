@@ -12,7 +12,7 @@
   animation: loading-bouncedelay 1.4s infinite ease-in-out both;
   animation-delay: -0.32s;
   border-radius: 100%;
-  background-color: rgba(255, 255, 255, 0.4);
+  background-color: rgba(143, 61, 77, 0.6);
 }
 
 .loading__animation__bounce--medium {
@@ -54,13 +54,13 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: #2f343d;
-  color: white;
+  background-color: #07080a;
+  color: #f4f4f6;
   z-index: 999;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  font-family: system-ui;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
 #loading-overlay-root.show {
@@ -88,6 +88,5 @@
   font-weight: 400;
   letter-spacing: 0;
   line-height: 1.25rem;
-  color: #ccc;
+  color: #78787c;
 }
-

@@ -5,13 +5,13 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-color: #2f343d;
-  color: white;
+  background-color: #07080a;
+  color: #f4f4f6;
   z-index: 1000;
   align-items: center;
   justify-content: center;
   flex-direction: column;
-  font-family: system-ui;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
 #error-overlay-root.show {
@@ -25,7 +25,7 @@
   width: 100%;
   height: 100%;
   z-index: 0;
-  opacity: 0.1;
+  opacity: 0.05;
   background-image: url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAwIiBoZWlnaHQ9IjIwMCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48cGF0aCBkPSJNMTAwIDEwMEw1MCA1MEwxMDAgNTBMNTAgMTAweiIgZmlsbD0id2hpdGUiLz48L3N2Zz4=');
   background-repeat: repeat;
 }
@@ -63,7 +63,7 @@
   font-weight: 700;
   letter-spacing: 0;
   line-height: 1rem;
-  color: #ccc;
+  color: #78787c;
   margin: 0;
   margin-top: 0.5rem;
   display: none;
@@ -75,8 +75,8 @@
 
 .error-reload-button {
   padding: 0.75rem 1.5rem;
-  background-color: #1d74f5;
-  color: white;
+  background-color: #8f3d4d;
+  color: #f4f4f6;
   border: none;
   border-radius: 4px;
   font-size: 0.875rem;
@@ -85,19 +85,18 @@
   line-height: 1.25rem;
   cursor: pointer;
   margin-top: 1rem;
-  transition: background-color 0.2s;
+  transition: background-color 0.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .error-reload-button:hover {
-  background-color: #1565c0;
+  background-color: #b34d63;
 }
 
 .error-reload-button:active {
-  background-color: #0d47a1;
+  background-color: #7a3342;
 }
 
 .error-reload-button:focus {
-  outline: 2px solid #1d74f5;
+  outline: 2px solid #8f3d4d;
   outline-offset: 2px;
 }
-

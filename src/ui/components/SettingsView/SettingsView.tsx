@@ -39,8 +39,7 @@ export const SettingsView = () => {
       flexDirection='column'
       height='full'
       width='full'
-      className='rcx-sidebar--main'
-      bg={process.platform === 'darwin' ? undefined : 'light'}
+      bg='surface-light'
     >
       <Box
         width='full'

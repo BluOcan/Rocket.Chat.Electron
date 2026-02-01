@@ -21,6 +21,7 @@ import { TopBar } from '../TopBar';
 import { UpdateDialog } from '../UpdateDialog';
 import TooltipProvider from '../utils/TooltipProvider';
 import { GlobalStyles, WindowDragBar } from './styles';
+import { VrmThemeOverrides } from './vrmTheme';
 
 export const Shell = () => {
   const appPath = useSelector(({ appPath }: RootState) => appPath);
@@ -82,11 +83,8 @@ export const Shell = () => {
 
   return (
     <TooltipProvider>
-      <PaletteStyleTag
-        theme={currentTheme}
-        selector=':root'
-        // tagId='sidebar-palette'
-      />
+      <PaletteStyleTag theme='dark' selector=':root' />
+      <VrmThemeOverrides />
       <GlobalStyles isTransparentWindowEnabled={isTransparentWindowEnabled} />
       {process.platform === 'darwin' && <WindowDragBar />}
       <Box
@@ -103,7 +101,8 @@ export const Shell = () => {
             width='100%'
             position='relative'
             alignSelf='stretch'
-            flexBasis='1 1 auto'
+            flexGrow={1}
+            flexShrink={1}
             bg={process.platform === 'darwin' ? 'light' : undefined}
           >
             <ServersView />

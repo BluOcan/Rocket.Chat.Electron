@@ -20,9 +20,10 @@ export const withTooltip = ({
     white-space: nowrap;
     pointer-events: none;
     opacity: 0;
-    color: #ffffff;
-    border-radius: 2px;
-    background-color: #1f2329;
+    color: #f4f4f6;
+    border-radius: 4px;
+    background-color: #111214;
+    border: 1px solid rgba(255, 255, 255, 0.08);
     font-size: 0.875rem;
     line-height: normal;
     z-index: 100000;

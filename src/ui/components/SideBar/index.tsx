@@ -73,13 +73,16 @@ export const SideBar = () => {
 
   const { t } = useTranslation();
 
-  const sidebarBg =
-    process.platform === 'darwin' && isTransparentWindowEnabled
-      ? undefined
-      : 'tint';
-
   return (
-    <Box className='rcx-sidebar--main' bg={sidebarBg}>
+    <Box
+      style={{
+        backgroundColor:
+          process.platform === 'darwin' && isTransparentWindowEnabled
+            ? 'transparent'
+            : '#07080a',
+        borderRight: '1px solid rgba(255, 255, 255, 0.06)',
+      }}
+    >
       <Box
         width='x44'
         display={isVisible ? 'flex' : 'none'}

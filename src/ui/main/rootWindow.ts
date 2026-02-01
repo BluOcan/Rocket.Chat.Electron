@@ -85,7 +85,7 @@ export const createRootWindow = (): void => {
     minWidth: 400,
     minHeight: 400,
     titleBarStyle: platformTitleBarStyle,
-    backgroundColor: enableVibrancy ? '#00000000' : '#2f343d',
+    backgroundColor: enableVibrancy ? '#00000000' : '#07080a',
     show: false,
     webPreferences,
     ...(enableVibrancy

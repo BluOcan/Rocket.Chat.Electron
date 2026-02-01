@@ -179,13 +179,12 @@ const DownloadsManagerView = () => {
 
   return (
     <Box
-      className='rcx-sidebar--main'
       display={isVisible ? 'flex' : 'none'}
       position='absolute'
       flexDirection='column'
       height='full'
       width='full'
-      backgroundColor='light'
+      bg='surface-light'
     >
       <Box
         minHeight={64}

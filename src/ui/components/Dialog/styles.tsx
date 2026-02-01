@@ -12,6 +12,11 @@ export const Wrapper = styled.dialog`
   background-color: transparent;
   max-height: 90vh;
 
+  &::backdrop {
+    background-color: rgba(7, 8, 10, 0.7);
+    backdrop-filter: blur(4px);
+  }
+
   &:not([open]) {
     display: none;
   }

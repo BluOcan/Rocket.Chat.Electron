@@ -26,25 +26,18 @@ export const ServerButtonWrapper = styled.li<ServerButtonWrapperProps>`
     left: -8px;
     content: '';
     transition:
-      height var(--transitions-duration),
-      opacity var(--transitions-duration);
+      height 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1);
     border-radius: 0 4px 4px 0;
 
-    background-color: var(
-      --rcx-color-surface-selected,
-      var(--rcx-color-neutral-450, #d7dbe0)
-    ) !important;
-
-    // background-color: var(
-    //   --rcx-color-surface-dark,
-    //   var(--rcx-color-neutral-800, #2f343d)
-    // ) !important;
+    background-color: #8f3d4d !important;
 
     ${({ isSelected }) =>
       isSelected &&
       css`
         height: 28px;
         opacity: 1;
+        box-shadow: 0 0 10px rgba(143, 61, 77, 0.25);
       `}
   }
 `;
@@ -55,6 +48,8 @@ type InitialsProps = {
 
 export const Initials = styled.span<InitialsProps>`
   line-height: 42px;
+  font-family: 'Outfit', sans-serif;
+  color: #78787c;
 
   ${({ visible }) => css`
     display: ${visible ? 'initial' : 'none'};

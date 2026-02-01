@@ -11,10 +11,10 @@ export const Wrapper = styled.section<WrapperProps>`
   top: 0;
   right: 0;
   bottom: 0;
-  background-color: #2f343d;
+  background-color: #07080a;
 
   ${({ isVisible }) => css`
-    display: ${isVisible ? 'flex' : 'none'};
+    display: ${isVisible ? 'block' : 'none'};
   `};
 `;
 
@@ -45,7 +45,7 @@ export const StyledWebView = styled('webview', {
   bottom: 0;
 
   ${({ isFailed }) => css`
-    display: ${isFailed ? 'none' : 'flex'};
+    display: ${isFailed ? 'none' : 'block'};
   `}
 `;
 

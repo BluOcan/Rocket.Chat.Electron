@@ -11,7 +11,7 @@ export const GlobalStyles = ({
   isTransparentWindowEnabled,
 }: GlobalStylesProps) => {
   const backgroundColor =
-    isDarwin && isTransparentWindowEnabled ? 'transparent' : '#2f343d';
+    isDarwin && isTransparentWindowEnabled ? 'transparent' : '#07080a';
 
   return (
     <Global
@@ -30,12 +30,14 @@ export const GlobalStyles = ({
 
         body {
           -webkit-font-smoothing: antialiased;
+          -moz-osx-font-smoothing: grayscale;
           margin: 0;
           padding: 0;
-          font-family: system-ui;
+          font-family: 'Inter', system-ui, -apple-system, sans-serif;
           font-size: 0.875rem;
           line-height: 1rem;
           background-color: ${backgroundColor};
+          color: #f4f4f6;
         }
       `}
     />
@@ -61,7 +63,7 @@ export const Wrapper = styled.div<WrapperProps>`
   cursor: default;
   user-select: none;
   background-color: ${({ isTransparentWindowEnabled }) =>
-    isDarwin && isTransparentWindowEnabled ? 'transparent' : '#2f343d'};
+    isDarwin && isTransparentWindowEnabled ? 'transparent' : '#07080a'};
   display: flex;
   flex-flow: row nowrap;
 `;

@@ -19,6 +19,7 @@ import { app, clipboard, Menu, webContents } from 'electron';
 import i18next from 'i18next';
 
 import { setupPreloadReload } from '../../../app/main/dev';
+import { VRM_WEBVIEW_CSS } from './vrmWebviewTheme';
 import { handle } from '../../../ipc/main';
 import { CERTIFICATES_CLEARED } from '../../../navigation/actions';
 import { isProtocolAllowed } from '../../../navigation/main';
@@ -595,6 +596,7 @@ export const attachGuestWebContentsEvents = async (): Promise<void> => {
       );
     }
 
+    webContents.insertCSS(VRM_WEBVIEW_CSS);
     webContents.executeJavaScript(injectableCode, true);
 
     if (process.env.NODE_ENV === 'development') {
